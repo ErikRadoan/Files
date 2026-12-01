@@ -1,0 +1,32 @@
+{
+  "date_utc": "2026-12-01T19:49:43",
+  "openmc_version": "0.16.0",
+  "python": "3.14.10",
+  "cross_sections_path": "/auto/brno2/brno2/erikradovan/data/endfb-viii.0-hdf5/cross_sections.xml",
+  "cross_sections_sha256": "ba7f6d5a371b5a8de8157356f8ef5d1c17cb0ed60accccfbc3075f46ae13f489",
+  "seed": 1001,
+  "graphite_density_g_cm3": 1.82,
+  "args": {
+    "model": "unitcell",
+    "R": 7.5,
+    "g": 0.5,
+    "w": 2.0,
+    "uf4": null,
+    "critical": true,
+    "thf4": 8.0,
+    "rings": 6,
+    "reflector_cm": 20.0,
+    "reflector_material": "bec",
+    "height": 200.0,
+    "bec_density": 2.2,
+    "graphite_density": 1.82,
+    "c_tsl": "c_Graphite",
+    "be_tsl": "c_Be_in_BeO",
+    "q_salt": 100.0,
+    "particles": 50000,
+    "inactive": 100,
+    "active": 150,
+    "id": 1,
+    "threads": 8
+  }
+}

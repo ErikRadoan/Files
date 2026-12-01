@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<model>
+  <materials>
+    <material id="7" name="fuel_salt" depletable="true" temperature="923.0">
+      <density value="2.898664182221911" units="g/cm3"/>
+      <nuclide name="Li7" ao="66.10050801764314"/>
+      <nuclide name="Li6" ao="0.0033051906604148135"/>
+      <nuclide name="Be9" ao="25.707038469895824"/>
+      <nuclide name="Th232" ao="8.0"/>
+      <nuclide name="U233" ao="0.18914832180063518"/>
+      <nuclide name="F19" ao="150.27448343529775"/>
+    </material>
+    <material id="8" name="barrier_graphite" temperature="873.0">
+      <density value="1.82" units="g/cm3"/>
+      <nuclide name="C12" ao="0.988922"/>
+      <nuclide name="C13" ao="0.011078"/>
+      <sab name="c_Graphite"/>
+    </material>
+    <material id="9" name="Be2C" temperature="823.0">
+      <density value="2.2" units="g/cm3"/>
+      <nuclide name="Be9" ao="2.0"/>
+      <nuclide name="C12" ao="0.988922"/>
+      <nuclide name="C13" ao="0.011078"/>
+      <sab name="c_Be_in_BeO"/>
+      <sab name="c_Graphite"/>
+    </material>
+  </materials>
+  <geometry>
+    <cell id="7" name="salt" material="7" region="-29 -21 22 -23 -24 25 26 27 -28" universe="3"/>
+    <cell id="8" name="graphite" material="8" region="29 -30 -21 22 -23 -24 25 26 27 -28" universe="3"/>
+    <cell id="9" name="be2c_wall" material="9" region="30 -21 22 -23 -24 25 26 27 -28" universe="3"/>
+    <surface id="21" type="x-plane" boundary="reflective" coeffs="13.0"/>
+    <surface id="22" type="x-plane" boundary="reflective" coeffs="-13.0"/>
+    <surface id="23" type="plane" boundary="reflective" coeffs="0.5773502691896257 1.0 0.0 15.01110699893027"/>
+    <surface id="24" type="plane" boundary="reflective" coeffs="-0.5773502691896257 1.0 0.0 15.01110699893027"/>
+    <surface id="25" type="plane" boundary="reflective" coeffs="-0.5773502691896257 1.0 0.0 -15.01110699893027"/>
+    <surface id="26" type="plane" boundary="reflective" coeffs="0.5773502691896257 1.0 0.0 -15.01110699893027"/>
+    <surface id="27" type="z-plane" boundary="reflective" coeffs="-10.0"/>
+    <surface id="28" type="z-plane" boundary="reflective" coeffs="10.0"/>
+    <surface id="29" type="z-cylinder" coeffs="0.0 0.0 10.0"/>
+    <surface id="30" type="z-cylinder" coeffs="0.0 0.0 12.0"/>
+  </geometry>
+  <settings>
+    <run_mode>eigenvalue</run_mode>
+    <particles>50000</particles>
+    <batches>250</batches>
+    <inactive>100</inactive>
+    <source type="independent" strength="1.0" particle="neutron">
+      <space type="fission">
+        <parameters>-10.0 -10.0 -10.0 10.0 10.0 10.0</parameters>
+      </space>
+    </source>
+    <seed>1005</seed>
+    <temperature_default>923.0</temperature_default>
+    <temperature_method>interpolation</temperature_method>
+  </settings>
+  </model>

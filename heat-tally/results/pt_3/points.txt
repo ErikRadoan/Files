@@ -1,0 +1,7 @@
+--model unitcell --R 7.5 --g 0.5 --w 2 --critical
+--model unitcell --R 7.5 --g 2 --w 2 --critical
+--model unitcell --R 7.5 --g 5 --w 2 --critical
+--model unitcell --R 10 --g 0.5 --w 2 --critical
+--model unitcell --R 10 --g 2 --w 2 --critical
+--model unitcell --R 10 --g 5 --w 2 --critical
+--model unitcell --R 12.5 --g 0.5 --w 2 --critical

@@ -1,0 +1,635 @@
+ ====================>     TALLY 1: TH232_CAPTURE     <=====================
+
+ Cell 25
+   Th232
+     (n,gamma)                            0.527873 +/- 0.000200406
+ ===================>     TALLY 2: U233_ABSORPTION     <====================
+
+ Cell 25
+   U233
+     Absorption Rate                      0.453037 +/- 0.000205671
+ =====================>     TALLY 3: BE_REACTIONS     <=====================
+
+ Cell 27
+   Be9
+     (n,2n)                               0.0282397 +/- 3.87295e-05
+     (n,a)                                0.0118053 +/- 9.57789e-06
+ =====================>     TALLY 4: BEC_SPECTRUM     <=====================
+
+ Cell 27
+   Incoming Energy [9.999999999999999e-06, 1.1521397221209948e-05)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [1.1521397221209948e-05, 1.3274259392890431e-05)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [1.3274259392890431e-05, 1.5293801528286787e-05)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [1.5293801528286787e-05, 1.7620596242973984e-05)
+     Total Material
+       Flux                                 8.05818e-08 +/- 8.05818e-08
+   Incoming Energy [1.7620596242973984e-05, 2.030138885898629e-05)
+     Total Material
+       Flux                                 2.30138e-08 +/- 2.30138e-08
+   Incoming Energy [2.030138885898629e-05, 2.3390036518662722e-05)
+     Total Material
+       Flux                                 5.46422e-08 +/- 5.46422e-08
+   Incoming Energy [2.3390036518662722e-05, 2.694859017501199e-05)
+     Total Material
+       Flux                                 6.51183e-08 +/- 5.78985e-08
+   Incoming Energy [2.694859017501199e-05, 3.1048541195790885e-05)
+     Total Material
+       Flux                                 1.46636e-07 +/- 1.05376e-07
+   Incoming Energy [3.1048541195790885e-05, 3.577225762558077e-05)
+     Total Material
+       Flux                                 1.75391e-07 +/- 1.08616e-07
+   Incoming Energy [3.577225762558077e-05, 4.121463896037726e-05)
+     Total Material
+       Flux                                 1.52516e-07 +/- 1.52516e-07
+   Incoming Energy [4.121463896037726e-05, 4.7485022679126186e-05)
+     Total Material
+       Flux                                 1.89243e-07 +/- 9.27031e-08
+   Incoming Energy [4.7485022679126186e-05, 5.4709380834437574e-05)
+     Total Material
+       Flux                                 3.65185e-07 +/- 1.71953e-07
+   Incoming Energy [5.4709380834437574e-05, 6.303285083200059e-05)
+     Total Material
+       Flux                                 6.3486e-07 +/- 3.86318e-07
+   Incoming Energy [6.303285083200059e-05, 7.262265124207526e-05)
+     Total Material
+       Flux                                 1.21814e-06 +/- 4.62207e-07
+   Incoming Energy [7.262265124207526e-05, 8.367144122173452e-05)
+     Total Material
+       Flux                                 4.54392e-07 +/- 1.70431e-07
+   Incoming Energy [8.367144122173452e-05, 9.640119103867236e-05)
+     Total Material
+       Flux                                 1.01806e-06 +/- 3.35784e-07
+   Incoming Energy [9.640119103867236e-05, 0.0001110676414554289)
+     Total Material
+       Flux                                 2.30076e-06 +/- 8.17755e-07
+   Incoming Energy [0.0001110676414554289, 0.00012796544156309215)
+     Total Material
+       Flux                                 1.91414e-06 +/- 5.84188e-07
+   Incoming Energy [0.00012796544156309215, 0.00014743406828359137)
+     Total Material
+       Flux                                 2.10663e-06 +/- 6.75056e-07
+   Incoming Energy [0.00014743406828359137, 0.00016986464646342474)
+     Total Material
+       Flux                                 5.37732e-06 +/- 1.23011e-06
+   Incoming Energy [0.00016986464646342474, 0.0001957078065745512)
+     Total Material
+       Flux                                 4.13322e-06 +/- 9.64706e-07
+   Incoming Energy [0.0001957078065745512, 0.0002254827378837128)
+     Total Material
+       Flux                                 7.86086e-06 +/- 1.34121e-06
+   Incoming Energy [0.0002254827378837128, 0.00025978761896842197)
+     Total Material
+       Flux                                 1.02819e-05 +/- 1.99106e-06
+   Incoming Energy [0.00025978761896842197, 0.00029931163512875256)
+     Total Material
+       Flux                                 1.1559e-05 +/- 1.56414e-06
+   Incoming Energy [0.00029931163512875256, 0.00034484882412482153)
+     Total Material
+       Flux                                 1.4374e-05 +/- 2.08785e-06
+   Incoming Energy [0.00034484882412482153, 0.0003973140284009237)
+     Total Material
+       Flux                                 2.0899e-05 +/- 2.3202e-06
+   Incoming Energy [0.0003973140284009237, 0.00045776127427661325)
+     Total Material
+       Flux                                 3.53611e-05 +/- 3.71672e-06
+   Incoming Energy [0.00045776127427661325, 0.0005274049473428096)
+     Total Material
+       Flux                                 3.59097e-05 +/- 3.78758e-06
+   Incoming Energy [0.0005274049473428096, 0.0006076441894767826)
+     Total Material
+       Flux                                 5.30173e-05 +/- 4.32769e-06
+   Incoming Energy [0.0006076441894767826, 0.0007000910076122174)
+     Total Material
+       Flux                                 6.28518e-05 +/- 4.85461e-06
+   Incoming Energy [0.0007000910076122174, 0.0008066026589697475)
+     Total Material
+       Flux                                 7.55614e-05 +/- 5.41783e-06
+   Incoming Energy [0.0008066026589697475, 0.0009293189633674604)
+     Total Material
+       Flux                                 0.000110828 +/- 6.19343e-06
+   Incoming Energy [0.0009293189633674604, 0.0010707052922159566)
+     Total Material
+       Flux                                 0.000137781 +/- 7.70199e-06
+   Incoming Energy [0.0010707052922159566, 0.0012336020978471708)
+     Total Material
+       Flux                                 0.00018362 +/- 7.97888e-06
+   Incoming Energy [0.0012336020978471708, 0.0014212819782215157)
+     Total Material
+       Flux                                 0.000249262 +/- 1.12385e-05
+   Incoming Energy [0.0014212819782215157, 0.0016375154234437147)
+     Total Material
+       Flux                                 0.000344037 +/- 1.21221e-05
+   Incoming Energy [0.0016375154234437147, 0.0018866465649352846)
+     Total Material
+       Flux                                 0.000488438 +/- 1.69897e-05
+   Incoming Energy [0.0018866465649352846, 0.0021736804490650684)
+     Total Material
+       Flux                                 0.00065844 +/- 2.31325e-05
+   Incoming Energy [0.0021736804490650684, 0.002504383588565667)
+     Total Material
+       Flux                                 0.000845897 +/- 2.30373e-05
+   Incoming Energy [0.002504383588565667, 0.002885399811814427)
+     Total Material
+       Flux                                 0.00118275 +/- 2.97309e-05
+   Incoming Energy [0.002885399811814427, 0.003324383737391845)
+     Total Material
+       Flux                                 0.00152071 +/- 2.86909e-05
+   Incoming Energy [0.003324383737391845, 0.003830154555422194)
+     Total Material
+       Flux                                 0.00189376 +/- 3.7184e-05
+   Incoming Energy [0.003830154555422194, 0.004412873205164589)
+     Total Material
+       Flux                                 0.00252731 +/- 3.96899e-05
+   Incoming Energy [0.004412873205164589, 0.0050842465083535135)
+     Total Material
+       Flux                                 0.00340424 +/- 4.92945e-05
+   Incoming Energy [0.0050842465083535135, 0.005857762359329054)
+     Total Material
+       Flux                                 0.00449688 +/- 4.89514e-05
+   Incoming Energy [0.005857762359329054, 0.0067489606969282)
+     Total Material
+       Flux                                 0.00584683 +/- 6.25714e-05
+   Incoming Energy [0.0067489606969282, 0.007775745701964372)
+     Total Material
+       Flux                                 0.00706118 +/- 7.13195e-05
+   Incoming Energy [0.007775745701964372, 0.00895874549234475)
+     Total Material
+       Flux                                 0.00925699 +/- 8.97256e-05
+   Incoming Energy [0.00895874549234475, 0.010321726542102795)
+     Total Material
+       Flux                                 0.0123827 +/- 0.000108511
+   Incoming Energy [0.010321726542102795, 0.011892071150027212)
+     Total Material
+       Flux                                 0.0164282 +/- 0.000120062
+   Incoming Energy [0.011892071150027212, 0.01370132755023545)
+     Total Material
+       Flux                                 0.0209611 +/- 0.000128353
+   Incoming Energy [0.01370132755023545, 0.015785843716417003)
+     Total Material
+       Flux                                 0.0265016 +/- 0.000136883
+   Incoming Energy [0.015785843716417003, 0.018187497592878136)
+     Total Material
+       Flux                                 0.0358335 +/- 0.000165337
+   Incoming Energy [0.018187497592878136, 0.020954538422734877)
+     Total Material
+       Flux                                 0.0456722 +/- 0.000191606
+   Incoming Energy [0.020954538422734877, 0.02414255607554347)
+     Total Material
+       Flux                                 0.0567264 +/- 0.00020737
+   Incoming Energy [0.02414255607554347, 0.027815597848167187)
+     Total Material
+       Flux                                 0.0759687 +/- 0.000243643
+   Incoming Energy [0.027815597848167187, 0.032047455175416684)
+     Total Material
+       Flux                                 0.0935529 +/- 0.000293115
+   Incoming Energy [0.032047455175416684, 0.036923146100489614)
+     Total Material
+       Flux                                 0.12129 +/- 0.000326636
+   Incoming Energy [0.036923146100489614, 0.04254062328805099)
+     Total Material
+       Flux                                 0.149768 +/- 0.000384456
+   Incoming Energy [0.04254062328805099, 0.04901274189394899)
+     Total Material
+       Flux                                 0.186788 +/- 0.000420459
+   Incoming Energy [0.04901274189394899, 0.05646952682608243)
+     Total Material
+       Flux                                 0.232288 +/- 0.000443367
+   Incoming Energy [0.05646952682608243, 0.06506078494570668)
+     Total Material
+       Flux                                 0.284095 +/- 0.000536916
+   Incoming Energy [0.06506078494570668, 0.07495911468832028)
+     Total Material
+       Flux                                 0.337994 +/- 0.000603204
+   Incoming Energy [0.07495911468832028, 0.08636337356743712)
+     Total Material
+       Flux                                 0.401209 +/- 0.000612389
+   Incoming Energy [0.08636337356743712, 0.09950267322341866)
+     Total Material
+       Flux                                 0.463556 +/- 0.000647783
+   Incoming Energy [0.09950267322341866, 0.11464098227792573)
+     Total Material
+       Flux                                 0.526362 +/- 0.000725533
+   Incoming Energy [0.11464098227792573, 0.13208242946536725)
+     Total Material
+       Flux                                 0.583339 +/- 0.000733103
+   Incoming Energy [0.13208242946536725, 0.1521774135812941)
+     Total Material
+       Flux                                 0.632027 +/- 0.000779555
+   Incoming Energy [0.1521774135812941, 0.1753296429966439)
+     Total Material
+       Flux                                 0.664336 +/- 0.000738637
+   Incoming Energy [0.1753296429966439, 0.2020042461617265)
+     Total Material
+       Flux                                 0.67945 +/- 0.000773615
+   Incoming Energy [0.2020042461617265, 0.23273711604003258)
+     Total Material
+       Flux                                 0.671666 +/- 0.000713274
+   Incoming Energy [0.23273711604003258, 0.26814567620160484)
+     Total Material
+       Flux                                 0.642967 +/- 0.000671826
+   Incoming Energy [0.26814567620160484, 0.3089412848668633)
+     Total Material
+       Flux                                 0.597032 +/- 0.000655014
+   Incoming Energy [0.3089412848668633, 0.35594352609821095)
+     Total Material
+       Flux                                 0.541553 +/- 0.000558584
+   Incoming Energy [0.35594352609821095, 0.4100966752495598)
+     Total Material
+       Flux                                 0.482468 +/- 0.000545371
+   Incoming Energy [0.4100966752495598, 0.4724886694647717)
+     Total Material
+       Flux                                 0.427838 +/- 0.000498554
+   Incoming Energy [0.4724886694647717, 0.5443729643424606)
+     Total Material
+       Flux                                 0.382357 +/- 0.000407659
+   Incoming Energy [0.5443729643424606, 0.6271937158677048)
+     Total Material
+       Flux                                 0.34957 +/- 0.000398299
+   Incoming Energy [0.6271937158677048, 0.7226147935158516)
+     Total Material
+       Flux                                 0.327004 +/- 0.000371126
+   Incoming Energy [0.7226147935158516, 0.8325532074018732)
+     Total Material
+       Flux                                 0.311794 +/- 0.000363214
+   Incoming Energy [0.8325532074018732, 0.9592176210269371)
+     Total Material
+       Flux                                 0.302803 +/- 0.000353047
+   Incoming Energy [0.9592176210269371, 1.105152723343537)
+     Total Material
+       Flux                                 0.298054 +/- 0.000319702
+   Incoming Energy [1.105152723343537, 1.2732903515742833)
+     Total Material
+       Flux                                 0.296247 +/- 0.000359155
+   Incoming Energy [1.2732903515742833, 1.4670083918421386)
+     Total Material
+       Flux                                 0.295287 +/- 0.000309309
+   Incoming Energy [1.4670083918421386, 1.690198640926169)
+     Total Material
+       Flux                                 0.297356 +/- 0.000347462
+   Incoming Energy [1.690198640926169, 1.9473449924859594)
+     Total Material
+       Flux                                 0.30104 +/- 0.000350332
+   Incoming Energy [1.9473449924859594, 2.243613518516484)
+     Total Material
+       Flux                                 0.308821 +/- 0.000299488
+   Incoming Energy [2.243613518516484, 2.5849562557704893)
+     Total Material
+       Flux                                 0.313066 +/- 0.000318549
+   Incoming Energy [2.5849562557704893, 2.9782307822183385)
+     Total Material
+       Flux                                 0.316943 +/- 0.000349873
+   Incoming Energy [2.9782307822183385, 3.4313379858372293)
+     Total Material
+       Flux                                 0.316352 +/- 0.000325491
+   Incoming Energy [3.4313379858372293, 3.9533807935057195)
+     Total Material
+       Flux                                 0.318018 +/- 0.000319508
+   Incoming Energy [3.9533807935057195, 4.554847048868157)
+     Total Material
+       Flux                                 0.321162 +/- 0.000335927
+   Incoming Energy [4.554847048868157, 5.247820213186592)
+     Total Material
+       Flux                                 0.319651 +/- 0.00029922
+   Incoming Energy [5.247820213186592, 6.04622212216174)
+     Total Material
+       Flux                                 0.320198 +/- 0.00032748
+   Incoming Energy [6.04622212216174, 6.966092675709238)
+     Total Material
+       Flux                                 0.321564 +/- 0.000347215
+   Incoming Energy [6.966092675709238, 8.025912079660738)
+     Total Material
+       Flux                                 0.326751 +/- 0.000342904
+   Incoming Energy [8.025912079660738, 9.246972113227859)
+     Total Material
+       Flux                                 0.329178 +/- 0.000315802
+   Incoming Energy [9.246972113227859, 10.653803880994934)
+     Total Material
+       Flux                                 0.331394 +/- 0.000321022
+   Incoming Energy [10.653803880994934, 12.274670642981079)
+     Total Material
+       Flux                                 0.336986 +/- 0.000292505
+   Incoming Energy [12.274670642981079, 14.142135623730951)
+     Total Material
+       Flux                                 0.340093 +/- 0.000323041
+   Incoming Energy [14.142135623730951, 16.2937162077228)
+     Total Material
+       Flux                                 0.347079 +/- 0.000300718
+   Incoming Energy [16.2937162077228, 18.772637663884094)
+     Total Material
+       Flux                                 0.353894 +/- 0.000335804
+   Incoming Energy [18.772637663884094, 21.628701541545542)
+     Total Material
+       Flux                                 0.358811 +/- 0.000325
+   Incoming Energy [21.628701541545542, 24.919286183914213)
+     Total Material
+       Flux                                 0.370378 +/- 0.000349616
+   Incoming Energy [24.919286183914213, 28.710499459388465)
+     Total Material
+       Flux                                 0.3977 +/- 0.000346526
+   Incoming Energy [28.710499459388465, 33.078506869094795)
+     Total Material
+       Flux                                 0.397422 +/- 0.000331859
+   Incoming Energy [33.078506869094795, 38.111061712336294)
+     Total Material
+       Flux                                 0.399933 +/- 0.000311055
+   Incoming Energy [38.111061712336294, 43.90926805098722)
+     Total Material
+       Flux                                 0.402794 +/- 0.000305547
+   Incoming Energy [43.90926805098722, 50.5896118908007)
+     Total Material
+       Flux                                 0.406385 +/- 0.000349189
+   Incoming Energy [50.5896118908007, 58.28630138607608)
+     Total Material
+       Flux                                 0.411297 +/- 0.000319691
+   Incoming Energy [58.28630138607608, 67.15396308241425)
+     Total Material
+       Flux                                 0.417168 +/- 0.000332997
+   Incoming Energy [67.15396308241425, 77.3707483650963)
+     Total Material
+       Flux                                 0.427465 +/- 0.000398949
+   Incoming Energy [77.3707483650963, 89.14191252165547)
+     Total Material
+       Flux                                 0.435465 +/- 0.000355425
+   Incoming Energy [89.14191252165547, 102.70393832203415)
+     Total Material
+       Flux                                 0.439587 +/- 0.000320954
+   Incoming Energy [102.70393832203415, 118.32928695908022)
+     Total Material
+       Flux                                 0.444059 +/- 0.000358404
+   Incoming Energy [118.32928695908022, 136.33187179581012)
+     Total Material
+       Flux                                 0.452252 +/- 0.00038221
+   Incoming Energy [136.33187179581012, 157.07336488705977)
+     Total Material
+       Flux                                 0.460961 +/- 0.000333194
+   Incoming Energy [157.07336488705977, 180.97046297358665)
+     Total Material
+       Flux                                 0.465362 +/- 0.000401791
+   Incoming Energy [180.97046297358665, 208.50325892249592)
+     Total Material
+       Flux                                 0.470113 +/- 0.000372593
+   Incoming Energy [208.50325892249592, 240.22488679628626)
+     Total Material
+       Flux                                 0.478761 +/- 0.000366042
+   Incoming Energy [240.22488679628626, 276.7726343200207)
+     Total Material
+       Flux                                 0.483453 +/- 0.000361299
+   Incoming Energy [276.7726343200207, 318.8807459961643)
+     Total Material
+       Flux                                 0.489958 +/- 0.000383789
+   Incoming Energy [318.8807459961643, 367.3951740817563)
+     Total Material
+       Flux                                 0.496346 +/- 0.00037016
+   Incoming Energy [367.3951740817563, 423.2905737751492)
+     Total Material
+       Flux                                 0.500133 +/- 0.000403736
+   Incoming Energy [423.2905737751492, 487.68988404573685)
+     Total Material
+       Flux                                 0.506242 +/- 0.000347654
+   Incoming Energy [487.68988404573685, 561.8868874856754)
+     Total Material
+       Flux                                 0.507084 +/- 0.000372032
+   Incoming Energy [561.8868874856754, 647.3722024111768)
+     Total Material
+       Flux                                 0.511274 +/- 0.00035076
+   Incoming Energy [647.3722024111768, 745.8632293948696)
+     Total Material
+       Flux                                 0.515712 +/- 0.0003559
+   Incoming Energy [745.8632293948696, 859.3386538552728)
+     Total Material
+       Flux                                 0.519672 +/- 0.000392591
+   Incoming Energy [859.3386538552728, 990.0781978606437)
+     Total Material
+       Flux                                 0.523538 +/- 0.000392528
+   Incoming Energy [990.0781978606437, 1140.7084197612173)
+     Total Material
+       Flux                                 0.52534 +/- 0.000382856
+   Incoming Energy [1140.7084197612173, 1314.255481764768)
+     Total Material
+       Flux                                 0.528858 +/- 0.000406564
+   Incoming Energy [1314.255481764768, 1514.205945556454)
+     Total Material
+       Flux                                 0.533459 +/- 0.000392806
+   Incoming Energy [1514.205945556454, 1744.576817347371)
+     Total Material
+       Flux                                 0.534309 +/- 0.000407106
+   Incoming Energy [1744.576817347371, 2009.9962495573295)
+     Total Material
+       Flux                                 0.537499 +/- 0.000391147
+   Incoming Energy [2009.9962495573295, 2315.796520429223)
+     Total Material
+       Flux                                 0.540502 +/- 0.000354138
+   Incoming Energy [2315.796520429223, 2668.121159536092)
+     Total Material
+       Flux                                 0.543844 +/- 0.000388907
+   Incoming Energy [2668.121159536092, 3074.0483713330595)
+     Total Material
+       Flux                                 0.545523 +/- 0.00037624
+   Incoming Energy [3074.0483713330595, 3541.7332363341675)
+     Total Material
+       Flux                                 0.548011 +/- 0.000390172
+   Incoming Energy [3541.7332363341675, 4080.5715467367395)
+     Total Material
+       Flux                                 0.549901 +/- 0.00040224
+   Incoming Energy [4080.5715467367395, 4701.3885679521045)
+     Total Material
+       Flux                                 0.552006 +/- 0.000435782
+   Incoming Energy [4701.3885679521045, 5416.656518263159)
+     Total Material
+       Flux                                 0.553247 +/- 0.000338678
+   Incoming Energy [5416.656518263159, 6240.745135776592)
+     Total Material
+       Flux                                 0.555555 +/- 0.000393437
+   Incoming Energy [6240.745135776592, 7190.210366561592)
+     Total Material
+       Flux                                 0.556523 +/- 0.000400835
+   Incoming Energy [7190.210366561592, 8284.12697372177)
+     Total Material
+       Flux                                 0.558117 +/- 0.000386304
+   Incoming Energy [8284.12697372177, 9544.471749518836)
+     Total Material
+       Flux                                 0.559314 +/- 0.000343589
+   Incoming Energy [9544.471749518836, 10996.565029282317)
+     Total Material
+       Flux                                 0.5593 +/- 0.000430412
+   Incoming Energy [10996.565029282317, 12669.579377122778)
+     Total Material
+       Flux                                 0.559759 +/- 0.000428071
+   Incoming Energy [12669.579377122778, 14597.125662948123)
+     Total Material
+       Flux                                 0.558798 +/- 0.000427121
+   Incoming Energy [14597.125662948123, 16817.928305074292)
+     Total Material
+       Flux                                 0.558012 +/- 0.000416155
+   Incoming Energy [16817.928305074292, 19376.603244059108)
+     Total Material
+       Flux                                 0.553717 +/- 0.00036076
+   Incoming Energy [19376.603244059108, 22324.554277259027)
+     Total Material
+       Flux                                 0.555393 +/- 0.000414671
+   Incoming Energy [22324.554277259027, 25721.00576147628)
+     Total Material
+       Flux                                 0.547852 +/- 0.000377144
+   Incoming Energy [25721.00576147628, 29634.192430699786)
+     Total Material
+       Flux                                 0.500971 +/- 0.00034404
+   Incoming Energy [29634.192430699786, 34142.730232386544)
+     Total Material
+       Flux                                 0.541414 +/- 0.000408327
+   Incoming Energy [34142.730232386544, 39337.19572239392)
+     Total Material
+       Flux                                 0.54153 +/- 0.000415183
+   Incoming Energy [39337.19572239392, 45321.94574861811)
+     Total Material
+       Flux                                 0.532722 +/- 0.000388335
+   Incoming Energy [45321.94574861811, 52217.21398079567)
+     Total Material
+       Flux                                 0.475724 +/- 0.000378949
+   Incoming Energy [52217.21398079567, 60161.526405766446)
+     Total Material
+       Flux                                 0.535439 +/- 0.000415326
+   Incoming Energy [60161.526405766446, 69314.48431551465)
+     Total Material
+       Flux                                 0.525918 +/- 0.00038496
+   Incoming Energy [69314.48431551465, 79859.9706982371)
+     Total Material
+       Flux                                 0.505743 +/- 0.000325509
+   Incoming Energy [79859.9706982371, 92009.84444885768)
+     Total Material
+       Flux                                 0.445921 +/- 0.000374522
+   Incoming Energy [92009.84444885768, 106008.19661570284)
+     Total Material
+       Flux                                 0.384055 +/- 0.000355349
+   Incoming Energy [106008.19661570284, 122136.25419136364)
+     Total Material
+       Flux                                 0.425326 +/- 0.000326991
+   Incoming Energy [122136.25419136364, 140718.0299649369)
+     Total Material
+       Flux                                 0.447366 +/- 0.000359355
+   Incoming Energy [140718.0299649369, 162126.8319412162)
+     Total Material
+       Flux                                 0.440394 +/- 0.000427278
+   Incoming Energy [162126.8319412162, 186792.76310111006)
+     Total Material
+       Flux                                 0.412062 +/- 0.000375615
+   Incoming Energy [186792.76310111006, 215211.36217352576)
+     Total Material
+       Flux                                 0.37469 +/- 0.000388575
+   Incoming Energy [215211.36217352576, 247953.55901188674)
+     Total Material
+       Flux                                 0.348626 +/- 0.000389208
+   Incoming Energy [247953.55901188674, 285677.14457886684)
+     Total Material
+       Flux                                 0.344547 +/- 0.000379309
+   Incoming Energy [285677.14457886684, 329139.9859714149)
+     Total Material
+       Flux                                 0.387222 +/- 0.000417141
+   Incoming Energy [329139.9859714149, 379215.2519760141)
+     Total Material
+       Flux                                 0.422071 +/- 0.000417151
+   Incoming Energy [379215.2519760141, 436908.9550356879)
+     Total Material
+       Flux                                 0.470166 +/- 0.000404801
+   Incoming Energy [436908.9550356879, 503380.16204699164)
+     Total Material
+       Flux                                 0.516257 +/- 0.000470185
+   Incoming Energy [503380.16204699164, 579964.2800220423)
+     Total Material
+       Flux                                 0.508201 +/- 0.000489786
+   Incoming Energy [579964.2800220423, 668199.8844246987)
+     Total Material
+       Flux                                 0.435696 +/- 0.000407323
+   Incoming Energy [668199.8844246987, 769859.6291623531)
+     Total Material
+       Flux                                 0.530726 +/- 0.000461096
+   Incoming Energy [769859.6291623531, 886985.8592152856)
+     Total Material
+       Flux                                 0.486841 +/- 0.00048044
+   Incoming Energy [886985.8592152856, 1021931.6413615509)
+     Total Material
+       Flux                                 0.464371 +/- 0.000511955
+   Incoming Energy [1021931.6413615509, 1177408.0373049495)
+     Total Material
+       Flux                                 0.457497 +/- 0.000436969
+   Incoming Energy [1177408.0373049495, 1356538.5689235502)
+     Total Material
+       Flux                                 0.43801 +/- 0.000515845
+   Incoming Energy [1356538.5689235502, 1562921.969845991)
+     Total Material
+       Flux                                 0.459655 +/- 0.000531003
+   Incoming Energy [1562921.969845991, 1800704.484035158)
+     Total Material
+       Flux                                 0.427849 +/- 0.000586799
+   Incoming Energy [1800704.484035158, 2074663.1638582961)
+     Total Material
+       Flux                                 0.379359 +/- 0.000499455
+   Incoming Energy [2074663.1638582961, 2390301.841102361)
+     Total Material
+       Flux                                 0.308175 +/- 0.000458929
+   Incoming Energy [2390301.841102361, 2753961.698992977)
+     Total Material
+       Flux                                 0.229816 +/- 0.000418801
+   Incoming Energy [2753961.698992977, 3172948.666609631)
+     Total Material
+       Flux                                 0.165148 +/- 0.000350131
+   Incoming Energy [3172948.666609631, 3655680.195051801)
+     Total Material
+       Flux                                 0.140064 +/- 0.000319219
+   Incoming Energy [3655680.195051801, 4211854.364090206)
+     Total Material
+       Flux                                 0.122169 +/- 0.000298489
+   Incoming Energy [4211854.364090206, 4852644.716656989)
+     Total Material
+       Flux                                 0.092615 +/- 0.000269309
+   Incoming Energy [4852644.716656989, 5590924.735401097)
+     Total Material
+       Flux                                 0.0684349 +/- 0.000242865
+   Incoming Energy [5590924.735401097, 6441526.471044417)
+     Total Material
+       Flux                                 0.0432314 +/- 0.000182259
+   Incoming Energy [6441526.471044417, 7421538.518384146)
+     Total Material
+       Flux                                 0.0279835 +/- 0.000163974
+   Incoming Energy [7421538.518384146, 8550649.326281369)
+     Total Material
+       Flux                                 0.0135623 +/- 0.000124545
+   Incoming Energy [8550649.326281369, 9851542.738735888)
+     Total Material
+       Flux                                 0.00671208 +/- 8.0316e-05
+   Incoming Energy [9851542.738735888, 11350353.713470269)
+     Total Material
+       Flux                                 0.00277165 +/- 5.20754e-05
+   Incoming Energy [11350353.713470269, 13077193.373412637)
+     Total Material
+       Flux                                 0.00103161 +/- 3.34077e-05
+   Incoming Energy [13077193.373412637, 15066753.93936615)
+     Total Material
+       Flux                                 0.000295379 +/- 1.80049e-05
+   Incoming Energy [15066753.93936615, 17359005.69696672)
+     Total Material
+       Flux                                 6.12531e-05 +/- 7.3572e-06
+   Incoming Energy [17359005.69696672, 20000000.000000004)
+     Total Material
+       Flux                                 1.19512e-05 +/- 4.37557e-06
+ ===================>     TALLY 5: HEATING_BY_CELL     <====================
+
+ Cell 25
+   Total Material
+     heating-local                        7.89873e+07 +/- 34559.6
+ Cell 26
+   Total Material
+     heating-local                        109981 +/- 52.8229
+ Cell 27
+   Total Material
+     heating-local                        630387 +/- 283.068
+ ====================>     TALLY 6: KAPPA_FISSION     <=====================
+
+ Cell 25
+   Total Material
+     Kappa-Fission Rate                   7.68583e+07 +/- 35001.9
